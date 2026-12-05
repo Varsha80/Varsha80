@@ -49,4 +49,4 @@ Workplace projects are described at a high level; internal code and data are not
 <p align="center">Thanks for visiting my GitHub! Let's build something meaningful. 💜</p>
 
 
-[Portfolio website source](https://github.com/Varsha80/Varsha80/blob/main/docs/index.html)
+🌐 [Visit my portfolio website](https://varsha80.github.io/Varsha80/) · [Source code](https://github.com/Varsha80/Varsha80/blob/main/docs/index.html)
